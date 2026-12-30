@@ -98,7 +98,6 @@ nav {
     margin-top: 10px;
 }
 
-/* 메인 캐릭터 */
 .portrait {
     width: 290px;
     flex-shrink: 0;
@@ -111,7 +110,7 @@ nav {
     50% { transform: translateY(-9px); }
 }
 
-/* 섹션 */
+/* 공통 섹션 */
 section {
     padding: 65px 0;
     border-top: 1px solid #292a31;
@@ -181,6 +180,7 @@ section {
     border-radius: 12px;
     padding: 25px;
     transition: .25s;
+    cursor: pointer;
 }
 
 .project-top {
@@ -249,7 +249,6 @@ section {
 
 .github-button:hover { background: #c5b4ff; }
 
-/* 하단 장식 */
 .bottom-decoration {
     display: flex;
     justify-content: center;
@@ -350,12 +349,10 @@ footer {
                     <stop offset="0" stop-color="#f8dfd0"/>
                     <stop offset="1" stop-color="#d8aa98"/>
                 </linearGradient>
-
                 <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
                     <stop offset="0" stop-color="#35323c"/>
                     <stop offset="1" stop-color="#111116"/>
                 </linearGradient>
-
                 <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
                     <stop offset="0" stop-color="#35313f"/>
                     <stop offset="1" stop-color="#15151c"/>
@@ -368,16 +365,12 @@ footer {
 
             <path d="M115 235 L115 285 Q150 315 185 285 L185 230Z"
                   fill="url(#skin)"/>
-
             <path d="M55 370 Q60 290 110 275 L150 310 L190 275 Q245 290 250 370Z"
                   fill="url(#jacket)"/>
-
             <path d="M115 280 L150 325 L185 280 L175 370 H125Z"
                   fill="#e7e2e7"/>
-
             <path d="M115 280 L150 325 L130 345 L95 292Z"
                   fill="#282632"/>
-
             <path d="M185 280 L150 325 L170 345 L205 292Z"
                   fill="#282632"/>
 
@@ -400,7 +393,6 @@ footer {
             <path d="M105 153 Q125 140 139 150"
                   stroke="#342b30" stroke-width="5" fill="none"
                   stroke-linecap="round"/>
-
             <path d="M161 150 Q178 140 197 153"
                   stroke="#342b30" stroke-width="5" fill="none"
                   stroke-linecap="round"/>
@@ -467,7 +459,7 @@ footer {
 
         <div class="project-grid">
 
-            <!-- 학점 계산기: gpa.html로 연결 -->
+            <!-- 학점 계산기 -->
             <a href="./gpa.html" class="project-card">
                 <div class="project-top">
                     <div class="project-category">PERSONAL PROJECT</div>
@@ -493,14 +485,14 @@ footer {
                 <div class="project-link">프로젝트 확인 →</div>
             </a>
 
-            <!-- 팀플 공강 찾기: 새 탭으로 연결 -->
+            <!-- 팀플 공강 찾기 -->
             <a
                 href="https://script.google.com/macros/s/AKfycbydE1BXVhH05I-zvvCbPJYhdAgsyU6ABWY58_JExL9iLgDhUvUeqoAkfhlZT3i2il6bXA/exec"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="project-card"
+                onclick="window.open(this.href, '_blank', 'noopener,noreferrer'); return false;"
             >
-
                 <div class="project-top">
                     <div class="project-category">TEAM PROJECT</div>
 
